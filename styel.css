@@ -1,0 +1,309 @@
+*{
+    font-family: sans-serif;
+
+}
+
+.par{
+    position: fixed;
+    z-index: 1000;
+    position:sticky ;
+    top: 0;
+    background-color: #1a77d4;
+    color: white;
+    display: flex;
+    border-radius: 8px;
+    justify-content: space-evenly;
+}   
+
+label{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu ul li {
+    list-style: none;
+    
+}
+
+.menu ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 25px;
+    
+   
+}
+.menu ul li p{
+    margin-left: 30px;
+    text-transform: capitalize;
+
+}
+
+.menu ul{
+    margin-top:auto ;
+    border-radius: 10px;
+    padding: 10px;
+    height: 100vh;
+    width: 40px;
+    background-color: #123;
+    overflow-x: hidden;
+    overflow-y: auto;
+    transition:width 0.5s linear;
+    will-change: width;
+    
+}
+.menu ul li{
+    display: flex;
+    
+
+}
+
+.menu ul:hover{
+    width: 200px;
+}
+
+.menu ul li:hover{
+    background-color:#2453826f;
+    border-radius: 12px;
+
+}
+.log_out{
+    border-radius: 12px;
+    width: 100%;
+    background-color: red;
+}
+.log_out:hover{
+    transform: translateY(-2px);
+}
+
+header {
+    position: fixed;
+    top: 70px;
+    z-index: 999;
+    
+}
+
+
+
+/* -------------------------------- */
+
+
+
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    
+}
+
+
+
+
+.contaner{
+    display: flex;
+    
+}
+#home{
+    scroll-margin-top: 60px;
+    margin-left: 60px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 100px  100px  ;
+    background-image: url(img/home.png);
+     background-position: center;
+    width: 100%;
+    height: auto;
+    
+}
+
+#about_me  #hello{
+    font-size: 22px;
+}
+
+#about_me  #name{
+    font-size: 30px;
+}
+
+#about_me {
+    scroll-margin-top: 60px;
+}
+
+#mi_img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    transition: .5s;
+
+}
+
+#logo_img{
+    border-radius: 50%;
+    background-color: #123;
+    width: 200px;
+    height: 200px;
+    transition: .5s;
+   
+}
+
+#mi_img:hover, #logo_img:hover{
+    transform: translateY(-4px);
+}
+
+.contant #about_me{
+    border-radius: 8px;
+    background-color: azure;
+    margin-left: 65px;
+}
+
+.contant #about_me h2{
+    text-align: center;
+    font-size: 30px;
+}
+
+.contant #about_me p{
+    text-align: center;
+    font-size: 18px;
+}
+/* ------------------ */
+
+#skills{
+    scroll-margin-top: 110px;
+    flex-wrap: wrap;
+    display: flex;
+    margin-left: 70px;
+}
+
+
+#skills img{
+    border-radius: 10px;
+    width: 200px;
+}
+
+
+#python, #HTML, #css, #JavaScript, #Computer_Skills{
+    max-width: 400px;
+    flex-grow:1;
+    width: 200px;
+    height: auto;
+    background-color: #123;
+    padding: 10px;
+    margin: 15px;
+    color: white;
+    border-radius: 10px;
+    
+}
+
+div h3{
+    text-align: center;
+    font-size: 25px;
+}
+
+div ul li{
+    font-size: 18px;
+    text-align: center;
+    list-style: none;
+}
+
+div img{
+    align-items: center;
+    justify-content: center;
+}
+
+
+#adrees{
+    text-align: center;
+    font-size: 30px;
+}
+/* ------------------------ */
+
+h2{
+    background-color: #1a77d4;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 30px;
+}
+
+#project{
+    scroll-margin-top: 190px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 80px;
+}
+#project div{
+    flex-wrap: wrap;
+}
+
+
+#project div img{
+    width: 250px;
+}
+
+#file, #python_project, #snak_game, #ping_pong{
+    width: 300px;
+    height: auto;
+    background-color: #123;
+    padding: 10px;
+    margin: 15px;
+    color: white;
+    border-radius: 10px;
+}
+
+/* ---------------- */
+.social-links ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+
+.social-links ul li a {
+    
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #123;
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px);
+    background-color: #1a77d4;
+}
+
+
+
+
+
+
+
+
+
+/* 0--------------------- */
+
+@media (max-width:700px) {
+    #home{
+       display: flex;
+       align-items: flex-start;
+    }
+    #logo_img, #mi_img {
+        
+        position: relative;
+        top: 100px;
+    }
+    
+}
